@@ -1,0 +1,222 @@
+/* ============================
+   التنسيق العام للصفحة
+============================ */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Tahoma, sans-serif;
+    background-color: #f2f8ff;
+}
+
+/* ============================
+   تنسيق الهيدر
+============================ */
+header {
+    background-color: #c8a58e;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    color: #333;
+    text-decoration: underline;
+}
+
+/* ============================
+   البطل/الهيرو (صورة كبيرة)
+============================ */
+.hero {
+    background: url("c:/Users/user/Desktop/وسائط/thorsten1970-shiba-6292660_1920.jpg") center/cover no-repeat;
+    height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 40px;
+    text-align: center;
+}
+
+/* ============================
+   الحاوية والبطاقات
+============================ */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    width: 300px;
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.card h3 {
+    color: #333;
+    margin: 15px 0 10px;
+}
+
+.card p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* ============================
+   قسم التواصل معنا
+============================ */
+.contact-section {
+    max-width: 700px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.contact-section h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.contact-section p {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+/* ============================
+   تنسيق نموذج التواصل
+============================ */
+.contact-form input,
+.contact-form textarea {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.contact-form button {
+    background-color: #c8a58e;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.contact-form button:hover {
+    background-color: #b89076;
+    transform: scale(1.05);
+}
+
+/* ============================
+   الفوتر
+============================ */
+footer {
+    background-color: #c8a58e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ============================
+   زر التقييم/التفاعل
+============================ */
+.feedback-section {
+    max-width: 500px;
+    margin: 40px auto;
+    background-color: #fffbe6;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.feedback-section h3 {
+    color: #ff9800;
+    margin-bottom: 15px;
+}
+
+.feedback-section p {
+    color: #555;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+#rateBtn {
+    background-color: #ff9800;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+/* ============================
+   قسم الفيديو في الصفحة الرئيسية
+============================ */
+.video-section {
+    text-align: center;
+    padding: 30px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.video-section h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.video-section video {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.video-section iframe {
+    width: 100%;
+    max-width: 800px;
+    height: 450px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
